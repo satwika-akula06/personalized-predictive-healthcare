@@ -18,3 +18,7 @@ build/
 
 backend/models/model.pkl
 backend/models/*.pkl
+
+# Frontend
+frontend/node_modules/
+frontend/build/
