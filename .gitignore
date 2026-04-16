@@ -1,0 +1,20 @@
+# Node
+node_modules/
+
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Env
+.env
+
+# Build
+dist/
+build/
+
+# OS
+.DS_Store
+
+backend/models/model.pkl
+backend/models/*.pkl
